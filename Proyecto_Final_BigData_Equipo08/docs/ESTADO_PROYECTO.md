@@ -1,6 +1,6 @@
 # Estado del proyecto · Equipo 08 (Grupo 512)
 
-**Última actualización:** 29/11/2026 · **Fase actual:** 8–14 (Tableau nativo, ensayo y publicación por los integrantes) · **Bloqueo activo:** Tableau Desktop no instalado.
+**Última actualización:** 30/11/2026 · **Fase actual:** lista para entregar (notebook ejecutado y con comentarios, dashboard publicado, presentación revisada en PowerPoint, repositorio publicado) · **Pendiente:** pregunta 53 de la guía y ensayo de la exposición.
 
 ## Ruta y contexto
 - **Proyecto (carpeta exclusiva en el repositorio):** `/Users/ariadnagomez/Desktop/BigData/Proyecto_Final_BigData_Equipo08/`
@@ -49,8 +49,8 @@ El PDF original **está truncado** (61 440 bytes, sin `%%EOF`) y sus fuentes inc
 | Entregable | Estado | Qué falta |
 |---|---|---|
 | Notebook Databricks (60 %) | **Ejecutado y verificado en Databricks** (dos corridas) | Que los integrantes lo revisen y comprendan; personalizar la reflexión |
-| Dashboard Tableau + repositorio (20 %) | **Parcial**: dashboard **publicado en Tableau Public web** (cuatro vistas, indicadores, filtros por tipo, mes, distrito y categoría, y acción por distrito; verificado contra Databricks; ver `tableau/Dashboard_publicado.md`); el `.twbx` sigue sin abrirse en Tableau Desktop | Instalar Tableau Desktop (Public Edition), abrirlo y probar T01–T10; publicar el repositorio (lo hacen ustedes) |
-| Presentación (20 %) | **Implementada**, cifras = Databricks; diapositivas 4 y 5 actualizadas | Ensayo y PDF de respaldo (la revisión visual en PowerPoint se hizo el 29/11/2026: sin cortes), ensayo, dominio individual (lo evalúa la profesora) |
+| Dashboard Tableau + repositorio (20 %) | **Publicado en Tableau Public** (cuatro vistas, indicadores, filtros, etiquetas en español; actualizado el 30/11/2026) y repositorio publicado en GitHub | El `.twbx` no se abrió en Tableau Desktop (no lo pide la rúbrica) |
+| Presentación (20 %) | **Revisada en PowerPoint (16 diapositivas)**, con diagrama de arquitectura y objetivos; cifras = Databricks | Ensayo y PDF de respaldo; el dominio individual lo evalúa la profesora |
 | Guía, simulador y defensa | Implementados (defensa ampliada a 50 preguntas) | Otra copia del PDF para la pregunta 53 |
 | Documentación | README, manual, matriz de rúbrica, división y commits, manual de demostración | Revisión humana |
 
@@ -61,15 +61,15 @@ El PDF original **está truncado** (61 440 bytes, sin `%%EOF`) y sus fuentes inc
 - **Atípicos:** se marcan con la valla de Tukey y **no se eliminan**.
 - **Unidad de conteo:** la solicitud (`unique_key`). Resultados = demanda registrada, no daño verificado.
 
-## Bloqueos y tareas manuales
-1. **Tableau Desktop** no está instalado: seguir `tableau/Instalacion_y_Pruebas_Tableau.md` (instalación, apertura, casos T01–T10 con valores esperados y hoja de evidencia). Hasta entonces el dashboard queda 🟨 parcial.
-2. **PDF de la guía** truncado: conseguir otra copia (pregunta 53).
-3. **Publicación en GitHub y commits:** los hacen los integrantes (ver `docs/Division_Trabajo_y_Commits.md`). Cuidado con los cambios ajenos ya preparados en el repositorio raíz.
-4. **Commits desde Databricks** guardan el notebook sin resultados (ajuste de administrador sin `commit_outputs`); para conservar salidas, exportar con *Include outputs*.
-5. El workspace de Databricks usa la sesión de Ariadna; la sesión caduca y hay que iniciar sesión de nuevo antes de la demostración.
+## Pendientes
+1. **PDF de la guía** truncado: conseguir otra copia completa (pregunta 53). No se inventaron los coeficientes.
+2. **Tableau Desktop** (opcional, no lo pide la rúbrica): el `.twbx` no se abrió ahí; el dashboard verificado es el publicado en Tableau Public.
+3. **Publicación en GitHub:** hecha el 30/11/2026 en `main`; cualquier cambio posterior requiere commit y push.
+4. **Commits desde Databricks** guardan el notebook sin resultados; para conservar salidas, exportar con *Include outputs* (así se hizo con la copia ejecutada el 30/11/2026).
+5. El workspace de Databricks usa la sesión de Ariadna; la sesión caduca y hay que iniciar sesión de nuevo antes de la demostración. La copia para exponer es `Proyecto_Final_BigData 2026-11-30 06:43:17`.
 
 ## Próxima acción
-Instalar Tableau → abrir y probar el libro → ensayar y exportar la presentación a PDF → ensayar con `docs/Manual_Demostracion.md` → commits según `docs/Division_Trabajo_y_Commits.md`.
+Ensayar con `docs/Manual_Demostracion.md` (iniciar sesión en Databricks y abrir la copia ejecutada), conseguir el PDF completo de la guía para la pregunta 53 y entregar presentación, enlace del repositorio, enlace del dashboard y acceso al notebook.
 
 ## Reglas de trabajo acordadas
 Sin commits, pushes, cambios de historial ni publicaciones por parte de la herramienta. Lo hecho en la Mac se hace en la Mac; nada en el equipo con Windows. No usar Remote Control.

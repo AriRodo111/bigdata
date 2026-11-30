@@ -36,15 +36,15 @@ Responsables **propuestos** (ver [Division_Trabajo_y_Commits.md](Division_Trabaj
 ## Dashboard en Tableau y repositorio (20 puntos)
 | ID | Criterio | Pts | Evidencia | Estado | Resp. | Pendiente |
 |---|---|--:|---|---|---|---|
-| T1 | Visualización 1 · evolución mensual | 3 | Hoja de línea (12 meses × 2 tipos) en `Dashboard_Equipo08.twbx` | 🟨 | A | Abrir en Tableau y probar |
-| T2 | Visualización 2 · top distritos | 3 | Hoja de barras ordenadas por tipo | 🟨 | A | ídem |
-| T3 | Visualización 3 · categorías de daño | 3 | Hoja de barras con porcentajes | 🟨 | A | ídem |
-| T4 | Visualización 4 · comparación por ZIP | 3 | Hoja de barras (ZIP como texto) | 🟨 | A | ídem |
-| T5 | Integración del dashboard | 2 | Un dashboard con las cuatro hojas y KPI | 🟨 | A | ídem |
-| T6 | Diseño y comunicación | 2 | Paleta, títulos, leyendas; `Guia_Tableau.md` | 🟨👤 | A | Revisar en Tableau |
-| T7 | Interactividad | 2 | Filtros de mes, distrito, tipo y categoría; acción por distrito | 🟨 | A | Probar T01–T10 |
-| T8 | Cumplimiento del objetivo | 2 | KPI y cuatro cortes responden la pregunta | 🟨👤 | A+D | — |
-| T9 | Repositorio y carpeta exclusiva | — | Carpeta `Proyecto_Final_BigData_Equipo08/`, README, `.gitignore` | 🟦 | D+A | **Hacer commit y publicar (lo hacen ustedes)**; entregar el enlace |
+| T1 | Visualización 1 · evolución mensual | 3 | Dashboard publicado en Tableau Public (`tableau/Dashboard_publicado.md`); valores = Databricks | ✅ | A | — |
+| T2 | Visualización 2 · top distritos | 3 | Dashboard publicado en Tableau Public (`tableau/Dashboard_publicado.md`); valores = Databricks | ✅ | A | — |
+| T3 | Visualización 3 · categorías de daño | 3 | Dashboard publicado en Tableau Public (`tableau/Dashboard_publicado.md`); valores = Databricks | ✅ | A | — |
+| T4 | Visualización 4 · comparación por ZIP | 3 | Dashboard publicado en Tableau Public (`tableau/Dashboard_publicado.md`); valores = Databricks | ✅ | A | — |
+| T5 | Integración del dashboard | 2 | Un dashboard publicado con las cuatro vistas e indicadores | ✅ | A | — |
+| T6 | Diseño y comunicación | 2 | Paleta, títulos y etiquetas en español, leyendas (30/11/2026) | ✅👤 | A | Valoración de la profesora |
+| T7 | Interactividad | 2 | Filtros de tipo, mes, distrito y categoría; clic en distrito; probados en pantalla | ✅ | A | — |
+| T8 | Cumplimiento del objetivo | 2 | Indicadores y cuatro cortes responden la pregunta | ✅👤 | A+D | Valoración de la profesora |
+| T9 | Repositorio y carpeta exclusiva | — | Repositorio en GitHub, carpeta `Proyecto_Final_BigData_Equipo08/` (enlace en el README del proyecto y en la entrega) | ✅ | D+A | Entregar el enlace |
 
 **Actualización (29/11/2026):** se construyó y **publicó un dashboard en Tableau Public web** con los datos de Databricks (ver `tableau/Dashboard_publicado.md`): cuatro vistas, título con integrantes y fuente, filtro por tipo y acción por distrito, verificados en pantalla contra los totales de Databricks. Incluye tabla de indicadores, paleta de la guía y filtros por tipo, mes, distrito y categoría (verificados los de tipo y mes). Sigue 🟨 porque no se ejecutaron todos los casos T01–T10 y el libro `.twbx` no se abrió en Tableau Desktop.
 
