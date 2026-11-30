@@ -1,0 +1,41 @@
+complaint_type,damage_category,complaint_count,share_pct,ranking
+Sidewalk Condition,Blocked - ATM,104,0.40299143643198,10
+Sidewalk Condition,Blocked - Construction,3406,13.19796954314721,3
+Sidewalk Condition,Broken Sidewalk,9988,38.70267756810168,1
+Sidewalk Condition,Canopy Complaint,64,0.24799473011199,14
+Sidewalk Condition,Cellar Door Defective,61,0.23636997713799,15
+Sidewalk Condition,Cellar Door New,2,0.00774983531600,19
+Sidewalk Condition,Cellar Door Open/Unprotected,75,0.29061882434998,13
+Sidewalk Condition,Defacement,14,0.05424884721200,17
+Sidewalk Condition,Defective Hardware,465,1.80183671096989,6
+Sidewalk Condition,Dumpster - Construction Waste,236,0.91448056728795,7
+Sidewalk Condition,Metal Protruding - Sign Stump,91,0.35261750687798,12
+Sidewalk Condition,Newspaper Box Complaint,185,0.71685976672996,9
+Sidewalk Condition,Pedestrian Ramp Defective,715,2.77056612546983,4
+Sidewalk Condition,Sidewalk Collapsed,603,2.33657534777386,5
+Sidewalk Condition,Sidewalk Grating - Defective,220,0.85248188475995,8
+Sidewalk Condition,Sidewalk Grating - Missing,39,0.15112178866199,16
+Sidewalk Condition,Sidewalk Staircase,103,0.39911651877398,11
+Sidewalk Condition,Sidewalk Violation,9427,36.52884876196381,2
+Sidewalk Condition,Unsafe Worksite,9,0.03487425892200,18
+Street Condition,Blocked - Construction,4245,6.03583108204180,4
+Street Condition,Cave-in,9647,13.71676382766956,2
+Street Condition,Crash Cushion Defect,225,0.31992037537324,13
+Street Condition,Defacement,20,0.02843736669984,19
+Street Condition,Defective Hardware,5490,7.80605715910707,3
+Street Condition,Depression Maintenance,31,0.04407791838476,18
+Street Condition,Dumpster - Construction Waste,584,0.83037110763543,9
+Street Condition,Failed Street Repair,3487,4.95805488411773,5
+Street Condition,Guard Rail - Street,106,0.15071804350917,14
+Street Condition,Hummock,18,0.02559363002986,20
+Street Condition,Line/Marking - After Repaving,507,0.72088724584104,10
+Street Condition,Line/Marking - Faded,386,0.54884117730698,11
+Street Condition,Plate Condition - Anti-Skid,53,0.07535902175459,17
+Street Condition,Plate Condition - Noisy,2927,4.16180861652211,7
+Street Condition,Plate Condition - Open,65,0.09242144177449,16
+Street Condition,Plate Condition - Shifted,622,0.88440210436514,8
+Street Condition,Pothole,38438,54.65377506042940,1
+Street Condition,"Rough, Pitted or Cracked Roads",3121,4.43765107351059,6
+Street Condition,Strip Paving,1,0.00142186833499,21
+Street Condition,Unsafe Worksite,66,0.09384331010948,15
+Street Condition,Wear & Tear,291,0.41376368548272,12

@@ -1,0 +1,516 @@
+{
+  "engine": "Databricks / Delta",
+  "spark": "4.2.0",
+  "run_id": "20261129T072350Z_0ef30ab7",
+  "rows": 96137,
+  "raw": 96137,
+  "rejected": 0,
+  "verified_at": "2026-11-29T07:28:13.603884+00:00",
+  "checks": [
+    {
+      "test": "Bronze street",
+      "actual": 70330,
+      "expected": 70330,
+      "passed": true
+    },
+    {
+      "test": "Bronze sidewalk",
+      "actual": 25807,
+      "expected": 25807,
+      "passed": true
+    },
+    {
+      "test": "Esquema de unión",
+      "actual": [
+        [
+          "complaint_id",
+          "string"
+        ],
+        [
+          "created_at",
+          "timestamp"
+        ],
+        [
+          "closed_at",
+          "timestamp"
+        ],
+        [
+          "report_year",
+          "int"
+        ],
+        [
+          "report_month",
+          "int"
+        ],
+        [
+          "month_start",
+          "date"
+        ],
+        [
+          "complaint_type",
+          "string"
+        ],
+        [
+          "damage_category",
+          "string"
+        ],
+        [
+          "borough",
+          "string"
+        ],
+        [
+          "zipcode",
+          "string"
+        ],
+        [
+          "status",
+          "string"
+        ],
+        [
+          "latitude",
+          "double"
+        ],
+        [
+          "longitude",
+          "double"
+        ],
+        [
+          "agency",
+          "string"
+        ],
+        [
+          "source_dataset",
+          "string"
+        ],
+        [
+          "ingestion_timestamp",
+          "timestamp"
+        ],
+        [
+          "source_file",
+          "string"
+        ],
+        [
+          "coordinates_valid",
+          "boolean"
+        ],
+        [
+          "negative_duration",
+          "boolean"
+        ]
+      ],
+      "expected": [
+        [
+          "complaint_id",
+          "string"
+        ],
+        [
+          "created_at",
+          "timestamp"
+        ],
+        [
+          "closed_at",
+          "timestamp"
+        ],
+        [
+          "report_year",
+          "int"
+        ],
+        [
+          "report_month",
+          "int"
+        ],
+        [
+          "month_start",
+          "date"
+        ],
+        [
+          "complaint_type",
+          "string"
+        ],
+        [
+          "damage_category",
+          "string"
+        ],
+        [
+          "borough",
+          "string"
+        ],
+        [
+          "zipcode",
+          "string"
+        ],
+        [
+          "status",
+          "string"
+        ],
+        [
+          "latitude",
+          "double"
+        ],
+        [
+          "longitude",
+          "double"
+        ],
+        [
+          "agency",
+          "string"
+        ],
+        [
+          "source_dataset",
+          "string"
+        ],
+        [
+          "ingestion_timestamp",
+          "timestamp"
+        ],
+        [
+          "source_file",
+          "string"
+        ],
+        [
+          "coordinates_valid",
+          "boolean"
+        ],
+        [
+          "negative_duration",
+          "boolean"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "test": "SHA-256 dimensión DCP",
+      "actual": "be8415760c605c6f1dbda7aa419525579321f018c3d5d9012cd03e22e1f1808e",
+      "expected": "be8415760c605c6f1dbda7aa419525579321f018c3d5d9012cd03e22e1f1808e",
+      "passed": true
+    },
+    {
+      "test": "Dimensión oficial tamaño",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "test": "Dimensión oficial nombres únicos",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "test": "Dimensión oficial códigos únicos",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "test": "Cardinalidad LEFT JOIN DCP",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Cobertura distritos identificados DCP",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "test": "Claves únicas",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Conciliación de registros",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Periodo 2025",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "test": "ZIP válido o nulo",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "test": "SQL y PySpark por mes",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "test": "Gold monthly_complaints",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Gold borough_complaints",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Gold damage_categories",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Gold zipcode_complaints",
+      "actual": 95384,
+      "expected": 95384,
+      "passed": true
+    },
+    {
+      "test": "Gold dashboard_dataset",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Meses y tipos",
+      "actual": 24,
+      "expected": 24,
+      "passed": true
+    },
+    {
+      "test": "Porcentajes borough_complaints",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "test": "Porcentajes damage_categories",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "test": "Porcentajes zipcode_complaints",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "test": "Encabezados monthly_complaints",
+      "actual": [
+        "month_start",
+        "complaint_type",
+        "complaint_count",
+        "report_year",
+        "report_month",
+        "previous",
+        "change",
+        "change_pct"
+      ],
+      "expected": [
+        "month_start",
+        "complaint_type",
+        "complaint_count",
+        "report_year",
+        "report_month",
+        "previous",
+        "change",
+        "change_pct"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Filas CSV monthly_complaints",
+      "actual": 24,
+      "expected": 24,
+      "passed": true
+    },
+    {
+      "test": "Total CSV monthly_complaints",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Encabezados borough_complaints",
+      "actual": [
+        "complaint_type",
+        "borough",
+        "complaint_count",
+        "share_pct",
+        "ranking"
+      ],
+      "expected": [
+        "complaint_type",
+        "borough",
+        "complaint_count",
+        "share_pct",
+        "ranking"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Filas CSV borough_complaints",
+      "actual": 12,
+      "expected": 12,
+      "passed": true
+    },
+    {
+      "test": "Total CSV borough_complaints",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Encabezados damage_categories",
+      "actual": [
+        "complaint_type",
+        "damage_category",
+        "complaint_count",
+        "share_pct",
+        "ranking"
+      ],
+      "expected": [
+        "complaint_type",
+        "damage_category",
+        "complaint_count",
+        "share_pct",
+        "ranking"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Filas CSV damage_categories",
+      "actual": 40,
+      "expected": 40,
+      "passed": true
+    },
+    {
+      "test": "Total CSV damage_categories",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Encabezados zipcode_complaints",
+      "actual": [
+        "complaint_type",
+        "zipcode",
+        "complaint_count",
+        "share_pct",
+        "ranking"
+      ],
+      "expected": [
+        "complaint_type",
+        "zipcode",
+        "complaint_count",
+        "share_pct",
+        "ranking"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Filas CSV zipcode_complaints",
+      "actual": 409,
+      "expected": 409,
+      "passed": true
+    },
+    {
+      "test": "Total CSV zipcode_complaints",
+      "actual": 95384,
+      "expected": 95384,
+      "passed": true
+    },
+    {
+      "test": "Encabezados dashboard_dataset",
+      "actual": [
+        "month_start",
+        "borough",
+        "zipcode",
+        "complaint_type",
+        "damage_category",
+        "complaint_count"
+      ],
+      "expected": [
+        "month_start",
+        "borough",
+        "zipcode",
+        "complaint_type",
+        "damage_category",
+        "complaint_count"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Filas CSV dashboard_dataset",
+      "actual": 19949,
+      "expected": 19949,
+      "passed": true
+    },
+    {
+      "test": "Total CSV dashboard_dataset",
+      "actual": 96137,
+      "expected": 96137,
+      "passed": true
+    },
+    {
+      "test": "Encabezados quality_summary",
+      "actual": [
+        "rule",
+        "issue",
+        "before",
+        "after",
+        "action"
+      ],
+      "expected": [
+        "rule",
+        "issue",
+        "before",
+        "after",
+        "action"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Filas CSV quality_summary",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "test": "Encabezados field_profile",
+      "actual": [
+        "source",
+        "field",
+        "rows",
+        "distinct_values",
+        "nulls",
+        "blanks",
+        "null_pct",
+        "example"
+      ],
+      "expected": [
+        "source",
+        "field",
+        "rows",
+        "distinct_values",
+        "nulls",
+        "blanks",
+        "null_pct",
+        "example"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Filas CSV field_profile",
+      "actual": 22,
+      "expected": 22,
+      "passed": true
+    }
+  ],
+  "export_dir": "/Volumes/bigdata_equipo08/bronze/equipo08_nyc311/exports/20261129T072350Z_0ef30ab7"
+}

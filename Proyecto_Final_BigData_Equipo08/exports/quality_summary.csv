@@ -1,0 +1,17 @@
+rule,issue,before,after,action
+RQ-01,Clave inválida,0,0,Cuarentena por primera causa
+RQ-02,Fecha inválida,0,0,Cuarentena por primera causa
+RQ-03,Fuera del periodo,0,0,Cuarentena por primera causa
+RQ-04,Tipo inesperado,0,0,Cuarentena por primera causa
+RQ-05,Distrito sin identificar,133,133,Etiqueta visible
+RQ-06,ZIP inválido o ausente,753,753,Exclusión solo del ranking ZIP
+RQ-07,Detalle sin identificar,0,0,Etiqueta visible
+RQ-08,Pareja de coordenadas inválida,19718,19718,Coordenadas nulas
+RQ-09,Claves con varias filas,0,0,Representante estable o cuarentena
+RQ-09,Copias exactas excedentes,0,0,Una fila por clave
+RQ-10,Cierre anterior a creación,8,8,Indicador de revisión
+RQ-10,horas hasta el cierre sobre la valla de Tukey · Sidewalk Condition,1578,1578,Marca informativa; no se elimina
+RQ-10,horas hasta el cierre sobre la valla de Tukey · Street Condition,5956,5956,Marca informativa; no se elimina
+RQ-10,solicitudes por día sobre la valla de Tukey · Sidewalk Condition,0,0,Marca informativa; no se elimina
+RQ-10,solicitudes por día sobre la valla de Tukey · Street Condition,2,2,Marca informativa; no se elimina
+RQ-11,Registros con clave cruzada,0,0,Cuarentena por primera causa

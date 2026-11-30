@@ -1,0 +1,23 @@
+source,field,rows,distinct_values,nulls,blanks,null_pct,example
+sidewalk,agency,25807,1,0,0,0.0,DOT
+sidewalk,borough,25807,6,0,0,0.0,BRONX
+sidewalk,closed_date,25807,25683,15,0,0.058123764869996514,2024-12-04T09:33:00.000
+sidewalk,complaint_type,25807,1,0,0,0.0,Sidewalk Condition
+sidewalk,created_date,25807,25783,0,0,0.0,2025-01-01T09:18:19.000
+sidewalk,descriptor,25807,19,0,0,0.0,Blocked - ATM
+sidewalk,incident_zip,25807,198,4,0,0.01549967063199907,10000
+sidewalk,latitude,25807,19381,116,0,0.449490448327973,40.50004910779944
+sidewalk,longitude,25807,19381,116,0,0.449490448327973,-73.701639115311
+sidewalk,status,25807,2,0,0,0.0,Closed
+sidewalk,unique_key,25807,25807,0,0,0.0,63586222
+street,agency,70330,1,0,0,0.0,DOT
+street,borough,70330,6,0,0,0.0,BRONX
+street,closed_date,70330,59374,3477,0,4.943836200767809,2025-01-01T10:16:00.000
+street,complaint_type,70330,1,0,0,0.0,Street Condition
+street,created_date,70330,68810,0,0,0.0,2025-01-01T02:27:33.000
+street,descriptor,70330,21,0,0,0.0,Blocked - Construction
+street,incident_zip,70330,211,749,0,1.0649793829091425,10000
+street,latitude,70330,31104,19602,0,27.871463102516707,40.500737075740155
+street,longitude,70330,31104,19602,0,27.871463102516707,-73.70166461005866
+street,status,70330,4,0,0,0.0,Closed
+street,unique_key,70330,70330,0,0,0.0,63575321
