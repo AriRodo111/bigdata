@@ -1,0 +1,3 @@
+# Solo para las pruebas locales (en Databricks ya vienen incluidos)
+pyspark>=4.0
+pyarrow>=15

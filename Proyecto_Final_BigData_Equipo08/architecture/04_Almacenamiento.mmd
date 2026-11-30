@@ -1,0 +1,6 @@
+flowchart LR
+  N0["Volumen en UC<br/>Originales y manifiesto"]
+  N1["Tablas Delta<br/>Bronze → Silver → Gold"]
+  N2["Volumen de salida<br/>CSV y validación por corrida"]
+  N3["Respaldo local<br/>Parquet de prueba y CSV"]
+  N0 --> N1 --> N2 --> N3
