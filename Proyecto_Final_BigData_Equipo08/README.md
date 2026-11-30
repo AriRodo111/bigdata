@@ -69,7 +69,7 @@ Un reporte no es un daño verificado; un problema físico puede generar varios f
 [NYC Open Data 311](https://data.cityofnewyork.us/d/erm2-nwe9) · [API Socrata](https://dev.socrata.com/foundry/data.cityofnewyork.us/erm2-nwe9) · [Acerca de NYC 311](https://portal.311.nyc.gov/about-nyc-311/) · [PySpark SQL](https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/index.html) · [Volúmenes de Unity Catalog](https://docs.databricks.com/aws/en/volumes/) · [Libros empaquetados de Tableau](https://help.tableau.com/current/pro/desktop/en-us/save_savework_packagedworkbooks.htm).
 
 ## Declaración de asistencia tecnológica
-*(Texto sugerido; ajústelo a la política de la universidad y confirme que describe lo que ocurrió.)* En este proyecto se usaron herramientas de inteligencia artificial generativa como apoyo para revisar, documentar, probar y depurar el código y los materiales. Los integrantes revisaron el contenido, ejecutaron el notebook en Databricks y son responsables de lo entregado.
+Usamos asistencia de IA para organizar la documentación y guiarnos con el código y las pruebas. Los resultados se ejecutaron en nuestras cuentas de Databricks y Tableau, y nosotros los revisamos. No usamos datos personales ni claves.
 
 ## Seguridad
 El repositorio no contiene credenciales ni datos personales. Los datos originales (`data/raw/`) se excluyen de Git y solo se publican agregados.
